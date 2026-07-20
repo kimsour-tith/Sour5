@@ -1,0 +1,43 @@
+:root{
+    --col1:orange;
+    --col2:red;
+    --col3:black;
+    --col4:white;
+    --col5:rgba(225,165,0,0.5);
+}
+body{
+    margin:0;
+
+}
+.header{
+    background-color: var(--col5);
+    position: sticky;
+    top:0;
+    border-bottom: 2px solid var(--col1);
+   padding:10px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   box-shadow: 2px 2px 1px var(--col4);
+}
+.logo{
+    font-family:Algerian;
+    color: var(--col2);
+    font-size: 14px;
+    text-shadow: 2px 2px 1px var(--col4);
+}
+.menu span:hover, .home{
+    color: var(--col2);
+    border-bottom: 2px solid var(--col2);
+    text-shadow:2px 2px 4px var(--col4);
+}
+.menu{
+    font-size: 20px;
+    font-weight: bold;
+}
+menu span{
+    margin-right: 14px;
+}
+.log{
+    font-size: 12px;
+}
